@@ -3,7 +3,6 @@
 
 ![alt text](https://i.imgur.com/MPQ6mz1.png)
 
-
 ![alt text](https://imgur.com/DqrsGnu.png)
 
 ![alt text](https://imgur.com/jPuxRJD.png)
@@ -11,3 +10,6 @@
 ![alt text](https://imgur.com/X9N14Tf.png)
 
 ![alt text](https://imgur.com/9JZASWQ.png)
+
+This was a thorough lab demonstrating how to configure DNS,Web Servers, and NAT for our topology. Throughout the lab, setup routines were strengthened and connectivity was tested for reliability.
+This was a complex lab but I did finish with a good understanding of what all the machines were doing and how they interacted with each other.
